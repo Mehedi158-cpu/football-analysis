@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Al-Nassr 2–1 Al-Ittihad — Match Summary (Saudi Super Cup SF)</title>
+<style>
+  :root{
+    --nassr-yellow:#f7d038;
+    --nassr-blue:#0b3a82;
+    --ittihad-yellow:#ffd000;
+    --ittihad-black:#111111;
+    --bg:#0b0f19;
+    --panel:#0f1526;
+    --panel-2:#131a31;
+    --text:#e9ecf1;
+    --muted:#aeb7c6;
+    --accent:#7dd3fc;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:linear-gradient(180deg,#0b0f19,#0a0d16);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";}
+  .wrap{max-width:980px;margin:24px auto;padding:20px}
+  .card{
+    background: radial-gradient(1200px 400px at 10% -10%, rgba(13,88,186,.25), transparent 60%),
+                radial-gradient(900px 400px at 110% -10%, rgba(255,208,0,.15), transparent 60%),
+                linear-gradient(180deg,var(--panel),var(--panel-2));
+    border:1px solid rgba(255,255,255,.06);
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.06);
+    overflow:hidden;
+  }
+  .head{
+    display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;
+    padding:20px 20px 14px 20px;border-bottom:1px solid rgba(255,255,255,.08);
+    background: linear-gradient(90deg, rgba(247,208,56,.25), rgba(11,58,130,.25));
+  }
+  .club{display:flex;align-items:center;gap:10px;justify-content:flex-start}
+  .club.right{justify-content:flex-end}
+  .crest{
+    width:44px;height:44px;border-radius:50%;display:grid;place-items:center;
+    color:#fff;font-weight:800;letter-spacing:.5px;font-size:13px;
+    box-shadow:0 6px 16px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.25);
+  }
+  .crest.nassr{background:conic-gradient(from 210deg, var(--nassr-blue), var(--nassr-yellow) 60%, var(--nassr-blue)); border:2px solid rgba(255,255,255,.18)}
+  .crest.ittihad{background:conic-gradient(from 210deg, var(--ittihad-black), var(--ittihad-yellow) 60%, var(--ittihad-black)); border:2px solid rgba(255,255,255,.18)}
+  .score{display:flex;align-items:center;gap:14px;font-size:18px}
+  .score .pill{
+    border:1px solid rgba(255,255,255,.14);
+    padding:6px 12px;border-radius:999px;
+    font-weight:700;background:rgba(255,255,255,.06);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.12);
+  }
+  .title{font-size:14px;color:var(--muted);padding:0 20px 14px 20px}
+  .row{
+    display:grid;grid-template-columns:90px 1fr 36%;gap:0;background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.03));
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:14px;overflow:hidden;position:relative;margin:12px 20px;
+    filter:drop-shadow(0 6px 18px rgba(0,0,0,.25));
+  }
+  .row:before{
+    content:"";position:absolute;inset:-2px auto -2px -2px;width:6px;border-radius:12px;
+    background: linear-gradient(180deg,var(--accent),transparent);
+  }
+  .cell{padding:14px 14px 14px 16px}
+  .minute{font-weight:800;letter-spacing:.2px}
+  .event{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .impact{color:#e6fbe9}
+  .chip{display:inline-flex;align-items:center;gap:8px;font-size:12px;padding:6px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06)}
+  .chip.goal{border-color:rgba(34,197,94,.6)}
+  .chip.equal{border-color:rgba(125,211,252,.7)}
+  .chip.red{border-color:rgba(239,68,68,.7);background:linear-gradient(180deg,rgba(239,68,68,.18),rgba(239,68,68,.10))}
+  .chip.var{border-color:rgba(245,158,11,.7)}
+  .chip.save{border-color:rgba(125,211,252,.7)}
+  .legend{display:flex;gap:10px;flex-wrap:wrap;padding:6px 20px 20px 20px;color:var(--muted);font-size:13px}
+  .footer{padding:10px 20px 20px 20px;color:var(--muted);font-size:12px}
+  .icon{width:15px;height:15px;display:inline-block;vertical-align:middle}
+  .icon.ball path{fill:#ffffff}
+  .icon.card rect{fill:#ef4444;stroke:#991b1b;stroke-width:1}
+  .icon.var rect{fill:#1f2937;stroke:#f59e0b;stroke-width:1}
+  .icon.glove path{fill:#e5e7eb;stroke:#64748b;stroke-width:1}
+  @media (max-width: 720px){
+    .row{grid-template-columns:72px 1fr}
+    .impact{grid-column:1 / -1;padding-top:0;color:#e2e8f0}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="head">
+        <div class="club">
+          <div class="crest nassr">AN</div>
+          <div class="name">Al-Nassr</div>
+        </div>
+        <div class="score">
+          <div class="pill">Saudi Super Cup — Semi Final</div>
+          <div class="pill">FT: <strong>2–1</strong></div>
+        </div>
+        <div class="club right">
+          <div class="name">Al-Ittihad</div>
+          <div class="crest ittihad">AI</div>
+        </div>
+      </div>
+
+      <div class="title">A to Z key moments timeline</div>
+
+      <div class="row">
+        <div class="cell minute">10′</div>
+        <div class="cell event">
+          <span class="chip goal">
+            <svg class="icon ball" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 2a8 8 0 1 1 0 16 8 8 0 0 1 0-16Zm3.2 4.2 2.4 3.1-1 3.8-3.8 1-3-2.4-3 2.4-3.8-1-1-3.8 2.4-3.1h4.9l1.4-2 1.5 2h3z"/>
+            </svg>
+            Goal
+          </span>
+          Sadio Mané scores → <strong>1–0</strong>
+        </div>
+        <div class="cell impact">Quick momentum for Al-Nassr</div>
+      </div>
+
+      <div class="row">
+        <div class="cell minute">16′</div>
+        <div class="cell event">
+          <span class="chip equal">
+            <svg class="icon ball" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 2a8 8 0 1 1 0 16 8 8 0 0 1 0-16Zm3.2 4.2 2.4 3.1-1 3.8-3.8 1-3-2.4-3 2.4-3.8-1-1-3.8 2.4-3.1h4.9l1.4-2 1.5 2h3z"/>
+            </svg>
+            Equaliser
+          </span>
+          Steven Bergwijn equalises → <strong>1–1</strong>
+        </div>
+        <div class="cell impact">Al-Ittihad strike back</div>
+      </div>
+
+      <div class="row">
+        <div class="cell minute">25′</div>
+        <div class="cell event">
+          <span class="chip red">
+            <svg class="icon card" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="5" y="3" width="14" height="18" rx="2" ry="2"></rect>
+            </svg>
+            Red Card
+          </span>
+          Sadio Mané sent off (after VAR review)
+        </div>
+        <div class="cell impact">Al-Nassr down to 10 men</div>
+      </div>
+
+      <div class="row">
+        <div class="cell minute">61′</div>
+        <div class="cell event">
+          <span class="chip goal">
+            <svg class="icon ball" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 2a8 8 0 1 1 0 16 8 8 0 0 1 0-16Zm3.2 4.2 2.4 3.1-1 3.8-3.8 1-3-2.4-3 2.4-3.8-1-1-3.8 2.4-3.1h4.9l1.4-2 1.5 2h3z"/>
+            </svg>
+            Goal
+          </span>
+          João Félix scores (assist: Cristiano Ronaldo) → <strong>2–1</strong>
+          <span class="chip var">
+            <svg class="icon var" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="6" width="18" height="12" rx="2" ry="2"></rect>
+            </svg>
+            VAR confirmed
+          </span>
+        </div>
+        <div class="cell impact">Game-winner confirmed by VAR</div>
+      </div>
+
+      <div class="row">
+        <div class="cell minute">90′+</div>
+        <div class="cell event">
+          <span class="chip save">
+            <svg class="icon glove" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M8 4c.6 0 1 .4 1 1v4h1V3.8a1 1 0 0 1 2 0V9h1V4.5a1 1 0 1 1 2 0V10h1V6.5a1 1 0 1 1 2 0V14c0 2.8-2.2 5-5 5H9.5c-2 0-3.8-1.3-4.4-3.2L3.2 12a2.5 2.5 0 0 1 4.8-1.4L8 12V5c0-.6.4-1 1-1z"/>
+            </svg>
+            Big Save
+          </span>
+          Bento denies late header
+        </div>
+        <div class="cell impact">Secures Al-Nassr victory</div>
+      </div>
+
+      <div class="legend">
+        <span>Legend:</span>
+        <span class="chip goal"><svg class="icon ball" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 2a8 8 0 1 1 0 16 8 8 0 0 1 0-16Zm3.2 4.2 2.4 3.1-1 3.8-3.8 1-3-2.4-3 2.4-3.8-1-1-3.8 2.4-3.1h4.9l1.4-2 1.5 2h3z"/></svg> Goal</span>
+        <span class="chip equal"><svg class="icon ball" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 2a8 8 0 1 1 0 16 8 8 0 0 1 0-16Zm3.2 4.2 2.4 3.1-1 3.8-3.8 1-3-2.4-3 2.4-3.8-1-1-3.8 2.4-3.1h4.9l1.4-2 1.5 2h3z"/></svg> Equaliser</span>
+        <span class="chip red"><svg class="icon card" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2" ry="2"></rect></svg> Red card</span>
+        <span class="chip var"><svg class="icon var" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2" ry="2"></rect></svg> VAR</span>
+        <span class="chip save"><svg class="icon glove" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4c.6 0 1 .4 1 1v4h1V3.8a1 1 0 0 1 2 0V9h1V4.5a1 1 0 1 1 2 0V10h1V6.5a1 1 0 1 1 2 0V14c0 2.8-2.2 5-5 5H9.5c-2 0-3.8-1.3-4.4-3.2L3.2 12a2.5 2.5 0 0 1 4.8-1.4L8 12V5c0-.6.4-1 1-1z"/></svg> Save</span>
+      </div>
+
+      <div class="footer">
+        Al-Nassr 2–1 Al-Ittihad • Saudi Super Cup Semi-Final • A-to-Z Moments
+      </div>
+    </div>
+  </div>
+</body>
+</html>
